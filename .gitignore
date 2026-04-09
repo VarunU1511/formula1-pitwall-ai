@@ -7,3 +7,5 @@ venv/
 dashboard/node_modules/
 dashboard/.next/
 node_modules/
+notes/
+docs/
