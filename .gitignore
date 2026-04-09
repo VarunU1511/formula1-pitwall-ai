@@ -1,0 +1,9 @@
+data/f1_cache/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+venv/
+api/venv/
+dashboard/node_modules/
+dashboard/.next/
